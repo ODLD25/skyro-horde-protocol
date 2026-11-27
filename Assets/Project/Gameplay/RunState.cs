@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class RunState : MonoBehaviour
 {
-    public GameState gameState {get; private set;}
+    public GameState gameState;
     public Action<GameState> stateChanged;
 
     public static RunState instance;
@@ -22,7 +22,7 @@ public class RunState : MonoBehaviour
         stateChanged?.Invoke(newGameState);
     }
 
-    public void Submit(ICommand command)
+    public bool Submit(ICommand command)
     {
         switch (command)
         {
@@ -30,6 +30,7 @@ public class RunState : MonoBehaviour
                 if (gameState != GameState.Paused)
                 {
                     moveCommand.Run();
+                    return true;
                 }
             break;
 
@@ -37,6 +38,7 @@ public class RunState : MonoBehaviour
                 if (gameState != GameState.Paused)
                 {
                     fireCommand.Run();
+                    return true;
                 }
             break;
             
@@ -44,6 +46,7 @@ public class RunState : MonoBehaviour
                 if (gameState != GameState.GameOver)
                 {
                     pauseCommand.Run();
+                    return true;
                 }
             break;
             
@@ -51,15 +54,19 @@ public class RunState : MonoBehaviour
                 if (gameState == GameState.GameOver)
                 {
                     retryCommand.Run();
+                    return true;
                 }
             break;
             case RotateCommand rotateCommand:
                 if (gameState != GameState.Paused)
                 {
                     rotateCommand.Run();
+                    return true;
                 }
             break;
         }
+
+        return false;
     }
 }
 
