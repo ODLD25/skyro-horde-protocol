@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{52c263e2-bc6c-4c36-b606-c20badb2071b}">
+		<property name="assetPath">
+			<value>UI/CardPick/UI_CardPick_02.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>2.1000000000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{292bf19d-5516-4276-ae64-181be64ecde2}</destination>
+		</relationship>
+	</object>
+</objects>

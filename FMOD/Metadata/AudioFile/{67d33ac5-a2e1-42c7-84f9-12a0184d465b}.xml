@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{67d33ac5-a2e1-42c7-84f9-12a0184d465b}">
+		<property name="assetPath">
+			<value>SFX/Enemy/Shoot/Enemy_Shoot_03.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.88500000000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{292bf19d-5516-4276-ae64-181be64ecde2}</destination>
+		</relationship>
+	</object>
+</objects>

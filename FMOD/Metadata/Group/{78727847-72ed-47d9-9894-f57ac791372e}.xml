@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{78727847-72ed-47d9-9894-f57ac791372e}">
+		<property name="name">
+			<value>SFX</value>
+		</property>
+		<relationship name="masters">
+			<destination>{3d785c0f-6c17-4460-b7e4-4c323f74029b}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{9f2341a2-ca09-4990-a729-6dde294b4f2e}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{15a962c2-2b93-4514-8d84-5f129f4e0e4b}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{5d2e332e-5737-455d-9198-84c431288c97}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{9f2341a2-ca09-4990-a729-6dde294b4f2e}">
+		<relationship name="effects">
+			<destination>{ac85e8e8-a79e-4e98-b1a4-b457a747c04b}</destination>
+			<destination>{290d9523-eed9-4e85-87c8-d6d91fe3344c}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{15a962c2-2b93-4514-8d84-5f129f4e0e4b}" />
+	<object class="MixerBusFader" id="{ac85e8e8-a79e-4e98-b1a4-b457a747c04b}" />
+	<object class="MultibandEqEffect" id="{290d9523-eed9-4e85-87c8-d6d91fe3344c}">
+		<property name="frequencyA">
+			<value>22000</value>
+		</property>
+	</object>
+</objects>

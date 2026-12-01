@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{1037f7c3-313e-4abd-996c-06ea5a1ba204}">
+		<property name="assetPath">
+			<value>SFX/Player/Shoot/Player_Shoot_06.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.96</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{292bf19d-5516-4276-ae64-181be64ecde2}</destination>
+		</relationship>
+	</object>
+</objects>

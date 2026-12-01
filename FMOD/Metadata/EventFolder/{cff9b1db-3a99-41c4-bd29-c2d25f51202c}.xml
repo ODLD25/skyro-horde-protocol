@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{cff9b1db-3a99-41c4-bd29-c2d25f51202c}">
+		<property name="name">
+			<value>SFX</value>
+		</property>
+		<relationship name="folder">
+			<destination>{7ad9c506-b77b-4616-a67c-9a8ee922ee39}</destination>
+		</relationship>
+	</object>
+</objects>
