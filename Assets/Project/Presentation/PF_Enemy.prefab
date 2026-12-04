@@ -128,7 +128,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a27ab04e902853d418d056d9e81fd74b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Gameplay::EnemyController
-  speed: 3.5
 --- !u!114 &5651397624225892683
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -143,3 +142,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Gameplay::ObjectPooler
   timeToDeactivate: 0
   hasBeenInitialized: 0
+  deactivateSound:
+    Guid:
+      Data1: 1217401952
+      Data2: 1190993595
+      Data3: -2064596070
+      Data4: -338184173
+    Path: event:/SFX/Enemy/Death

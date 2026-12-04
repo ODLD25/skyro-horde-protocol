@@ -273,7 +273,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Gameplay::WeaponController
   fireRate: 0.15
   shootForce: 25
-  ammoPrefab: {fileID: 2923286928830284501, guid: a525478122fd4194ca5da62f4d7f026b, type: 3}
+  shootSound:
+    Guid:
+      Data1: -157822906
+      Data2: 1258432599
+      Data3: 1006945726
+      Data4: -655036000
+    Path: event:/SFX/Player/Shoot
   shootPoint: {fileID: 7945343304157017177}
 --- !u!1 &4405493281862557511
 GameObject:

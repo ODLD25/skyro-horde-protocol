@@ -48,7 +48,8 @@ public class FireCommand : ICommand
     public void Run()
     {
         if (test) return;
-        weaponController.Shoot();
+        if (weaponController)
+            weaponController.Shoot();
     }
 }
 
