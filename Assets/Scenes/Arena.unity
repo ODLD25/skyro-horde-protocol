@@ -910,62 +910,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1171625480}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &750390974
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 750390976}
-  - component: {fileID: 750390975}
-  m_Layer: 0
-  m_Name: GameObject
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &750390975
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 750390974}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 27f11ac84d6c10c4895fc1766b9ca1ed, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Eugen
-  functionGraph:
-    limitDomain: 0
-    domainMin: 0
-    domainMax: 1
-    combineMode: 3
-    expression: -0.5*(x - 1.5)^-1 + 1.5
-    keys:
-    - x: -0.658112
-      y: 15.131028
-      inTangent: 0
-      outTangent: 0
-      tangentMode: 0
---- !u!4 &750390976
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 750390974}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.99734, y: -1, z: 15.01937}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -1735,4 +1679,3 @@ SceneRoots:
   - {fileID: 4665706872782247972}
   - {fileID: 1827328072}
   - {fileID: 63297313}
-  - {fileID: 750390976}
