@@ -1621,6 +1621,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PF_Player
       objectReference: {fileID: 0}
+    - target: {fileID: 4405493281862557511, guid: cf1cef1314c0a944ca5a1c3bdaacb666, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     - target: {fileID: 5914611469341790293, guid: cf1cef1314c0a944ca5a1c3bdaacb666, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
