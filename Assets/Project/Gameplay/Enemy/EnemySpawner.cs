@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using FMODUnity;
 using UnityEngine;
 using UnityEngine.Playables;
 using VContainer;
@@ -14,6 +15,8 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField]private float timeBetweenWaves;
     [SerializeField]private int startingWave;
 
+    [SerializeField]private EventReference music;
+
     public Action<int> newWave;
     private bool spawningPaused;
 
@@ -23,6 +26,7 @@ public class EnemySpawner : MonoBehaviour
     void Awake()
     {
         playableDirector = GetComponent<PlayableDirector>();
+        RuntimeManager.PlayOneShot(music);
     }
 
     private void Start()
@@ -85,6 +89,7 @@ public class EnemySpawner : MonoBehaviour
         playableDirector.playableAsset = waves[curWave].waveTimeline;
         playableDirector.Play();
 
+        RuntimeManager.StudioSystem.setParameterByName("Wave", curWave);
         newWave?.Invoke(curWave);
     }
 }

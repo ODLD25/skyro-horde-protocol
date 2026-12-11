@@ -1,0 +1,2 @@
+start "" /wait "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Unity.exe" -batchmode -quit -projectPath "C:\Users\Oliver\Documents\GitHub\skyro-horde-protocol" -executeMethod HordeProtocol.Editor.HordeBuild.BuildWindowsFromCommandLine -logFile "C:\Skyro\horde-protocol\Logs\build.log"
+echo %ERRORLEVEL%
