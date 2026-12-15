@@ -40,5 +40,11 @@ public class EnemyController : MonoBehaviour
             DealDamage();
             collision.gameObject.GetComponent<ObjectPooler>().Deactivate();
         }
+
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            GetComponent<ObjectPooler>().Deactivate();
+            runState.ChangeGameState(GameState.GameOver);
+        }
     }
 }

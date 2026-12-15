@@ -477,7 +477,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Gameplay::EnemyPool
   prefab: {fileID: 379431685336433287, guid: 1737fa02e977c9b4b872e0695f13a578, type: 3}
   startingAmount: 5
-  keepItFilled: 0
+  keepItFilled: 1
 --- !u!1 &400112245
 GameObject:
   m_ObjectHideFlags: 0
