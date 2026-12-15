@@ -1,10 +1,12 @@
 using System;
+using FMODUnity;
 using UnityEngine;
 
 public class ObjectPooler : MonoBehaviour
 {
     [SerializeField]private float timeToDeactivate;
     [SerializeField]private bool hasBeenInitialized;
+    [SerializeField]private EventReference deactivateSound;
     private ObjectPool objectPool;
 
     public void Initialize(ObjectPool objectPool)
@@ -19,6 +21,10 @@ public class ObjectPooler : MonoBehaviour
         if (GetComponent<Rigidbody>())
         {
             GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
+            if (!deactivateSound.IsNull)
+            {
+                RuntimeManager.PlayOneShot(deactivateSound);
+            }
         }
     
         objectPool.AddObject(gameObject);

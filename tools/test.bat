@@ -1,0 +1,2 @@
+start "" /wait "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Unity.exe" -batchmode -projectPath "C:\Users\Oliver\Documents\GitHub\skyro-horde-protocol" -runTests -testPlatform PlayMode -testResults "C:\Skyro\horde-protocol\Logs\playmode-results.xml" -logFile "C:\Skyro\horde-protocol\Logs\tests.log"
+echo %ERRORLEVEL%

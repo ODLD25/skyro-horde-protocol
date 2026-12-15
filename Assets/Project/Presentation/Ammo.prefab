@@ -154,3 +154,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Gameplay::AmmoScript
   timeToDeactivate: 5
+  hasBeenInitialized: 0
+  deactivateSound:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 

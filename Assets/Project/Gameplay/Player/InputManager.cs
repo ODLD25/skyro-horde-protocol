@@ -6,6 +6,7 @@ using VContainer;
 public class InputManager : MonoBehaviour
 {
     [Inject]private RunState runState;
+    private int justNeedToPush;
     [SerializeField]private Rigidbody playerRb;
     private Horde inputActions;
 
